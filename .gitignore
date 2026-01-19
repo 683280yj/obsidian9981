@@ -1,0 +1,18 @@
+# Obsidian workspace cache
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Plugin data
+.obsidian/plugins/*/data.json
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/manifest.json
+.obsidian/plugins/*/styles.css
+
+# Cache
+.obsidian/cache
+
+# Trash
+.trash/
+
+# macOS
+.DS_Store
